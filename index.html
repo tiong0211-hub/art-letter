@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f5f3ed">
-  <meta name="description" content="한 점의 그림에서 시작하는 사유. 작품과 질문을 모은 당신의 작은 미술 서재, ART LETTER.">
-  <title>ART LETTER — 그림을 읽는 시간</title>
+  <meta name="description" content="한 점의 작품에서 시작하는 사유. 작품과 질문을 모은 당신의 작은 미술 서재, ART LETTER.">
+  <title>ART LETTER — 미술을 읽는 시간</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -639,7 +639,7 @@ function homeView() {
   shelfMode = 'home';
   const letter = DATA.letters.find(l => l.featured) || DATA.letters[0];
   if (!letter) return `<section class="view-heading"><span class="eyebrow">A LETTER, A LITTLE PAUSE</span><h1>첫 번째 그림을 기다리는 시간.</h1><p>정식 발행을 마친 레터가 이곳에 놓입니다.</p></section>`;
-  return `<section class="intro fade-in"><div><span class="eyebrow">A LITTLE ART, A LONGER PAUSE.</span><h1>그림을 읽는 시간,<br><em>나를 만나는 순간.</em></h1></div><div class="intro-side"><span class="intro-line"></span><p>한 점의 그림에서 시작하는 사유.<br>서두르지 않아도 괜찮은,<br>당신을 위한 작은 미술 서재입니다.</p></div></section>
+  return `<section class="intro fade-in"><div><span class="eyebrow">A LITTLE ART, A LONGER PAUSE.</span><h1>미술을 읽는 시간,<br><em>나를 만나는 순간.</em></h1></div><div class="intro-side"><span class="intro-line"></span><p>한 점의 그림에서 시작하는 사유.<br>서두르지 않아도 괜찮은,<br>당신을 위한 작은 미술 서재입니다.</p></div></section>
     <section class="feature fade-in" aria-label="이번 서재의 레터"><a class="feature-art" href="${routeTo(letter.id)}"><img src="${esc(letter.image)}" alt="${esc(letter.artwork.artist)}의 ${esc(letter.artwork.title)}"><span class="feature-image-tag">A LETTER FOR YOU</span></a>
       <div class="feature-copy"><div class="feature-kicker"><span class="category-label">${esc(letter.category)}</span><span class="edition-label">${letter.pilot ? 'PILOT LETTER · 00' : 'A LETTER FOR YOU'}</span></div><h2><a href="${routeTo(letter.id)}">${esc(letter.title)}</a></h2><p class="feature-desc">${esc(letter.summary)}</p><div class="feature-meta"><span>${shortDate(letter.date)}</span><i></i><span>약 ${readTime(letter)}분 읽기</span><i></i><span>${DATA.mode === 'public' ? (letter.pilot ? '창간 준비호' : '발행 레터') : '창간 프리뷰'}</span></div><div class="feature-actions"><a class="button button-dark" href="${routeTo(letter.id)}">레터 펼치기 <span>↗</span></a>${bookmarkButton(letter)}</div></div></section>
     <div class="feature-art-credit"><span>${esc(letter.artwork.artist)} &nbsp;·&nbsp; ${esc(letter.artwork.title)}, ${esc(letter.artwork.date)} &nbsp; / &nbsp; ${esc(letter.artwork.institution)}</span><span class="credit-mark">Open Access Collection</span></div>
