@@ -1,0 +1,7 @@
+// Cloudflare가 이 저장소에서 공개하는 것은 site/ 폴더(독자용 사이트)뿐입니다.
+// 댓글·예약 워커는 각자 폴더의 wrangler.toml로 따로 배포합니다.
+{
+  "name": "art-letter-kr",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}
