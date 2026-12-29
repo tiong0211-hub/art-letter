@@ -6,9 +6,9 @@ preview_urls = false
 
 [vars]
 # 댓글을 허용할 사이트 주소(쉼표로 여러 개 가능). 스킴+호스트만, 경로 없이.
-ALLOWED_ORIGINS = "https://tiong0211-hub.github.io"
+ALLOWED_ORIGINS = "https://art-letter-kr.artletter-kr.workers.dev,https://tiong0211-hub.github.io"
 # 발행된 레터 목록. 여기 있는 레터 ID에만 댓글을 받습니다. 비우면 ID 형식만 검사합니다.
-PUBLICATION_URL = "https://tiong0211-hub.github.io/art-letter/publication.json"
+PUBLICATION_URL = "https://art-letter-kr.artletter-kr.workers.dev/publication.json"
 
 # D1 데이터베이스 (wrangler d1 create art-letter-comments 로 생성됨)
 [[d1_databases]]
